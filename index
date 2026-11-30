@@ -257,7 +257,7 @@
   <p>A space elevator is a concept that is am a long tube or connection that goes from the earth – located around the equator – until it can reach a geostationary orbit - around 35,786km. This is when the structure orbits with a period equal to one day and has a rotation rate equal to the rotation rate of the earth’s surface meaning to a terrestrial observer the object appears stationary.</p><p>Its structure will consist of a base station in which people can travel on earth to it. This space station also could be on water which might even have provide use in terms of high-altitude support and control. At the top, however, will have a station which will be the counterweight or centre of mass for the elevator, and thus would require large reels to alter the positioning.<br>Furthermore, it would have a long cord or tether, which would be used to connect the two together. On this cord, there will be an electromagnetically propelled vehicle. Due to the sheer size of the structure, it would also be required to travel at thousands of kilometres per hour This must be big enough to transport the cargo and the passengers together to the station.</p>
   <figure>
     <img src="space elevator picture.png" alt="Space elevator diagram" id="figImg">
-    <figcaption>Figure 1: Space elevator design (click to enlarge)</figcaption>
+    <figcaption>Figure 1: Space elevator design</figcaption>
   </figure>
   <p>second paragraph</p>
 </section>
@@ -274,7 +274,12 @@
 <section class="station" id="Carbon nanotubes" data-alt="1000">
   <span class="badge"> Station . 1,000 km </span>
   <h2>CARBON NANOTUBES</h2>
-  <p>Carbon nanotubes play a special role in the space elevators design because it's one of the few materials that is well suited for the cable structure. Space elevators require a material with low density and high strength. If the cable were also to have a constant cross-sectional area and reach high altitudes for a geostationary orbit it requires strength of about 63 GPA. Carbon nanotubes fit this, with single or multi-walled nanotubes possessing a strength of about 100GPA.</p><p>However, even with such a groundbreaking discovery there are still issues with the model. For example, if there was an error in its production and vacancies appeared even in a single nanotube it would prove dire for its production. It would reduce the tensile strength at least 70% below its actual strength, and if a geosynchronous orbit is to be reached a strength of 63 Gpa is required. Furthermore, just because it has a high maximum strength, does not mean it is the strength that will be obtained. An example is how we have not yet achieved regular glass to possess the same strength as a glass whisker. Same material and yet one has a much higher strength than the other. It is speculated that we would have the same issue with carbon nanotubes.</p>
+  <p>Carbon nanotubes play a special role in the space elevators design because it's one of the few materials that is well suited for the cable structure. Space elevators require a material with low density and high strength. If the cable were also to have a constant cross-sectional area and reach high altitudes for a geostationary orbit it requires strength of about 63 GPA. Carbon nanotubes fit this, with single or multi-walled nanotubes possessing a strength of about 100GPA.</p>
+<figure>
+<img src="densityofmaterials.png alt="the strength and densities of materials" id="figImg">
+<figcaption>Figure 2: Densities and strengths of materials</figcaption>
+</figure>
+<p>However, even with such a groundbreaking discovery there are still issues with the model. For example, if there was an error in its production and vacancies appeared even in a single nanotube it would prove dire for its production. It would reduce the tensile strength at least 70% below its actual strength, and if a geosynchronous orbit is to be reached a strength of 63 Gpa is required. Furthermore, just because it has a high maximum strength, does not mean it is the strength that will be obtained. An example is how we have not yet achieved regular glass to possess the same strength as a glass whisker. Same material and yet one has a much higher strength than the other. It is speculated that we would have the same issue with carbon nanotubes.</p>
 </section>
 
 <section class="station" id="Why has it not been achieved yet?" data-alt="100">
