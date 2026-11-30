@@ -276,7 +276,7 @@
   <h2>CARBON NANOTUBES</h2>
   <p>Carbon nanotubes play a special role in the space elevators design because it's one of the few materials that is well suited for the cable structure. Space elevators require a material with low density and high strength. If the cable were also to have a constant cross-sectional area and reach high altitudes for a geostationary orbit it requires strength of about 63 GPA. Carbon nanotubes fit this, with single or multi-walled nanotubes possessing a strength of about 100GPA.</p>
 <figure>
-<img src="densityofmaterials.png alt="the strength and densities of materials" id="figImg">
+<img src="densityofmaterials.png" alt="the strength and densities of materials" id="figImg">
 <figcaption>Figure 2: Densities and strengths of materials</figcaption>
 </figure>
 <p>However, even with such a groundbreaking discovery there are still issues with the model. For example, if there was an error in its production and vacancies appeared even in a single nanotube it would prove dire for its production. It would reduce the tensile strength at least 70% below its actual strength, and if a geosynchronous orbit is to be reached a strength of 63 Gpa is required. Furthermore, just because it has a high maximum strength, does not mean it is the strength that will be obtained. An example is how we have not yet achieved regular glass to possess the same strength as a glass whisker. Same material and yet one has a much higher strength than the other. It is speculated that we would have the same issue with carbon nanotubes.</p>
