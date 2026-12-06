@@ -318,11 +318,11 @@
   }
 
   window.onload = getLastUpdatedTime;
+  window.addEventListener('load', getLastUpdatedTime);
 </script>
   <!-- Placeholder for total word count -->
 <p id="totalWordCount"></p>
 <hr>
-
 <script>
   // Function to calculate and display word count for a specified section
   function displayWordCount(sectionId, outputId) {
@@ -347,6 +347,7 @@
   }
   // Run the function for specific sections and display total count when the page loads
   window.onload = displayTotalWordCount;
+  window.addEventListener('load', displayTotalWordCount);
 </script>
     
 </body>
