@@ -322,11 +322,13 @@
 <p id="totalWordCount"></p>
 <hr>
 <script>
-  function displayWordCount(sectionId, outputId) {
-    const text = document.getElementById(sectionId).textContent;
-    const wordArray = text.trim().split(/\s+/);
-    const wordCount = wordArray.length;
-    return wordCount;
+ function displayWordCount(sectionId, outputId) {
+  const section = document.getElementById(sectionId).cloneNode(true);           
+  section.querySelectorAll('a[href^="#"]').forEach(link => link.remove());      
+  const text = section.textContent;                                             
+  const wordArray = text.trim().split(/\s+/);
+  const wordCount = wordArray.length;
+  return wordCount;
   }
   function displayTotalWordCount() {
     const IntroductionCount = displayWordCount("Introduction_InText");
